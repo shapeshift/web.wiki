@@ -15,7 +15,8 @@ Our team has a preference for "context-free" communications. With respect to our
     1. For non-blocking issues, operations should create a follow up ticket since the work most likely won't be addressed during the release process
     1. Below is an example of what this thread might look like <img width="937" alt="Screenshot 2024-01-09 at 12 21 48 PM" src="https://github.com/shapeshift/web/assets/15096737/69a0d8b4-1e50-44e6-ae2d-92c536e9a313">
 1. Once Operations has finished their initial review and documented all issues found,  Operations tags the release owner.
-1. Release owner is responsible for either directly resolving the blocking issues identified or delegating the work out to team members as needed. The release owner is responsible for this coordination and should follow up to make sure all issues are resolved in a timely manner to not slow the release from moving forward. 
+1. Release owner is responsible for either directly resolving the blocking issues identified or delegating the work out to team members as needed. The release owner is responsible for this coordination and should follow up to make sure all issues are resolved in a timely manner to not slow the release from moving forward.
+1. A release owner may change mid-release and delegate the role to a new release owner which will take over. They may become release owner when back online, or wait for the substition release owner, as long as operations are aware of the current owner at all times.
 1. Once all blocking  issues have been resolved the release owner should comment on the PR with enough context to guide their next round of testing and ping operations in the discord release thread as well.
 1. Rinse and repeat until no more blockers and release is pushed to production 
 

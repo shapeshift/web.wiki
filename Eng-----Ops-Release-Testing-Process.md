@@ -18,7 +18,7 @@ Our team has a preference for "context-free" communications. With respect to our
 1. Rinse and repeat until no more blockers and release is pushed to production 
 
 
-Ephemeral Env Testing
+### Ephemeral Env Testing
 
 Follow same process as above from #3 down, engineer should alert Operations in #operations-public to request feature testing. 
 Engineers who request testing assistance should actively indicate the priority of this testing to operations.

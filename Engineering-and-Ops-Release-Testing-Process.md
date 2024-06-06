@@ -8,7 +8,7 @@ Our team has a preference for "context-free" communications. With respect to our
 
 
 1. Engineer who is the “release owner” will create a PR for the release using the release script. This PR in GitHub will act as the primary location for communications. 
-1. The release owner will create a release thread in Discord and tag operations alert them that the release is ready for their testing. 
+1. The release owner will create a release thread on the related post of #engineering-prs Discord and tag operations alert them that the release is ready for their testing. 
 1. Operations will conduct its initial review and test the release.
 1. Once completed, Operations will comment with all issues found on the release PR in GitHub.
     1. Each issue should be very clearly marked as a blocker or non-blocking
